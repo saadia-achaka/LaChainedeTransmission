@@ -1,5 +1,5 @@
 # 📡 La Chaîne de Transmission Numérique
-(creenshots\2.PNG)
+![Chaîne de Transmission Numérique](screenshots/2.PNG)
 
 ## 📖 À propos du projet
 
